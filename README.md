@@ -2,11 +2,6 @@
 
 Дополнение к [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme): фирменные иконки для файлов с расширениями `.код` и `.сайт`.
 
-| Расширение файла | Иконка |
-| --- | --- |
-| `.код` | `sova-kod` |
-| `.сайт` | `sova-site` |
-
 ## Требования
 
 - Visual Studio Code 1.80 или новее.
