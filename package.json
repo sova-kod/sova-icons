@@ -1,0 +1,55 @@
+{
+  "name": "sova-icons",
+  "displayName": "Сова Иконки",
+  "description": "Иконки файлов .код и .сайт для Material Icon Theme",
+  "version": "0.1.0",
+  "publisher": "sova-kod",
+  "icon": "images/sova-256.png",
+  "license": "ОГЛ",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sova-kod/sova-icons"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "keywords": [
+    "сова",
+    "sova",
+    "код",
+    "сайт",
+    "icons",
+    "file-icons",
+    "russian"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "sova-icons.install",
+        "title": "Установить иконки",
+        "category": "Сова"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "npx --yes @vscode/vsce package --allow-missing-repository"
+  },
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "private": true
+}
